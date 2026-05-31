@@ -1,0 +1,10 @@
+{ 
+  "instances": [
+    {
+      "prompt": "TEXT_PROMPT"
+    }
+  ],
+  "parameters": {
+    "sampleCount": IMAGE_COUNT
+  }
+}
